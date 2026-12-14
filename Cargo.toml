@@ -1,10 +1,10 @@
 [package]
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 name = "deltachat_message_parser"
-version = "0.14.1"
+version = "0.14.2"
 edition = "2018"
 license = "MPL-2.0"
-description = "email, link, hashtag, md and more - parsing for deltachat messages"
+description = "DEPRECATED, no longer maintained: email, link, hashtag, md and more - parsing for deltachat messages"
 repository = "https://github.com/deltachat/message-parser"
 keywords = ["markdown", "deltachat-messenger", "deltachat", "dc", "message-parser"]
 categories = ["parser-implementations"]
