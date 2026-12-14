@@ -1,5 +1,8 @@
 # DeltaChat Message Parser
 
+> [!WARNING]
+> **This project is discontinued and no longer maintained!**
+
 Parsing of Links, Email adresses, simple text formatting (markdown subset), user mentions, hashtags and more in DeltaChat messages.
 
 The specification can be found in [spec.md](./spec.md).
